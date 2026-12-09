@@ -1,0 +1,14 @@
+# Aasta Frisør AS
+
+- Bransje: Frisering og barbering
+- Sted: Oslo
+- E-post: post@aasta.as
+- Telefon: 22 60 01 00
+
+## Tjenester
+
+- Klipp og frisering: Vi klipper og friserer håret ditt, ut fra hva du ønsker og hva som passer håret ditt.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
