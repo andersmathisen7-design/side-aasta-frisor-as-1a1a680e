@@ -1,5 +1,5 @@
 "use strict";
-const LAGER = "side-4cc0a126";
+const LAGER = "side-1abf358d";
 const FORHAND = ["./","./icon.svg","./manifest.webmanifest","./pwa.js","./style.css","./tjenester/klipp-og-frisering/"];
 
 self.addEventListener("install", (e) => {
